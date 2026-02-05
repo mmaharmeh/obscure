@@ -1,0 +1,5 @@
+git init
+git add .
+git commit -m "Initial commit - BoothAI Arabia v1.0.0"
+git remote add origin https://github.com/YOUR_USERNAME/boothai-arabia.git
+git push -u origin main
